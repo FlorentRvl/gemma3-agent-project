@@ -1,0 +1,22 @@
+{
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "Question",
+        "name": "How do I upgrade my plan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Go to the Billing section of your dashboard and select 'Change Plan' to view available upgrades."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use the API for free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, our Free Tier allows for up to 1,000 requests per month."
+        }
+      }
+    ]
+  }
